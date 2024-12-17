@@ -19,6 +19,10 @@
 
 </details>
 
+### Known incompatibilities
+
+There are bound to be problems with other plugins but I'm not going to go and find that out for you - If you find it yourself and report it I might try to fix the incompatibility but I cannot promise anything.
+
 > [!NOTE]
 > Please ensure you have checked the whole wiki and issues tab before creating a new issue.
 > 
