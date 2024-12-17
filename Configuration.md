@@ -18,7 +18,7 @@ All following entries should be under the `defaults` section OR a [group section
 
   </details>
 
-- 🟥 `background` The background color as a hex (AARRGGBB or RRGGBB) or named text color or `transparent`.
+- 🟥 `background` The background color as a hex _(AARRGGBB or RRGGBB)_ or named text color or `transparent`.
   - <details>
     <summary>Hex Example</summary>
 
