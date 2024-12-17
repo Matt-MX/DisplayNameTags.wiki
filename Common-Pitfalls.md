@@ -1,9 +1,11 @@
 <details>
 <summary>My placeholders do not work.</summary>
 
-> [!NOTE]
-> PlaceholderAPI no longer comes with the `Player` expansion builtin.
->
-> Ensure you have this downloaded using `/papi ecloud download Player` and `/papi reload` if your `%player_name%` placeholder is not working.
+- If your `%player_name%` placeholder is not working ensure you have the `Players` extension installed using the `/papi ecloud download Players` command followed by `/papi reload`. PAPI no longer ships this package by default so you need to install it yourself.
 
 </details>
+
+> [!NOTE]
+> Please ensure you have checked the whole wiki and issues tab before creating a new issue.
+> 
+> If you still cannot find what you need, make an [issue](https://github.com/Matt-MX/DisplayNameTags/issues).
