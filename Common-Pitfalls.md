@@ -12,6 +12,13 @@
 
 </details>
 
+<details>
+<summary>Why can't I see entities or water through name tags?</summary>
+
+- Due to how **Mojank** renders the text displays, some components of the game do not appear when looking through a translucent name tag. The only solution for this is to set your `see-through` option to `true`.
+
+</details>
+
 > [!NOTE]
 > Please ensure you have checked the whole wiki and issues tab before creating a new issue.
 > 
