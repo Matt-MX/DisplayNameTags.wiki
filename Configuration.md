@@ -81,6 +81,19 @@ All following entries should be under the `defaults` section OR a [group section
 
   </details>
 
+- ⬅️ `translate` The offset of the text display
+  - <details>
+    <summary>Random Translation Example</summary>
+
+    > ```yml
+    >   translate:
+    >     x: 2.0
+    >     y: 0.2 # Default offset from gap section
+    >     z: 2.0
+    > ```
+
+  </details>
+
 - 🔁 `refresh-every` The period (in milliseconds) between refreshing players' nametag.
   - Can be any `long` value. Setting to `-1` will not refresh the nametag.
 
