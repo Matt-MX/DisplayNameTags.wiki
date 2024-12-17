@@ -5,6 +5,13 @@
 
 </details>
 
+<details>
+<summary>Why isn't scale working?</summary>
+
+- Ensure you are following the format of the `scale` section found documented [here](https://github.com/Matt-MX/DisplayNameTags/wiki/Configuration#options).
+
+</details>
+
 > [!NOTE]
 > Please ensure you have checked the whole wiki and issues tab before creating a new issue.
 > 
