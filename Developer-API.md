@@ -1,10 +1,10 @@
 # Getting Started
 
-## Interfacing with default behaviour
+# Interfacing with default behaviour
 
 TODO
 
-## Overriding default behaviour
+# Overriding default behaviour
 
 If you wish to override the built-in behaviour of the plugin, access your `config.yml` and change the following:
 
