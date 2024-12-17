@@ -6,7 +6,7 @@
 </details>
 
 <details>
-<summary>Why isn't scale working?</summary>
+<summary>How can I adjust scale properly?</summary>
 
 - Ensure you are following the format of the `scale` section found documented [here](https://github.com/Matt-MX/DisplayNameTags/wiki/Configuration#options).
 
