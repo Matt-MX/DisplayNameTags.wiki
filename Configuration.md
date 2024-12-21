@@ -120,6 +120,8 @@ If you wish for different ranks to have unique appearances, we can use the `grou
 
 > [!NOTE] 
 > NameTags will first apply the `defaults` section then apply the highest group a user has permission to.
+>
+> You should set `priority` to an integer for your groups to override each other and take priority.
 
 <details>
 <summary>Example: MVP Rank</summary>
@@ -132,7 +134,10 @@ defaults:
   background: black
 
 groups:
+  donator:
+    background: gray
   mvp:
+    priority: 2 # Will always override donator
     background: red
 ```
 
